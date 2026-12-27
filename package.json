@@ -1,0 +1,17 @@
+{
+  "name": "winter-fair-circuit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn a list of requests and a few room limits into two workshop rotations and printable passes for every student.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/fair-circuit/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/fair-circuit/model.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py fair-circuit"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
